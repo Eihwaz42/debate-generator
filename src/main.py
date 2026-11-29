@@ -1,22 +1,46 @@
 import random
 import json
 
+# Load the question bank from the JSON file
 with open("data/questions.json", "r") as file:
     questions = json.load(file)
 
+# Keep track of previously displayed questions
+used_questions = set()
+
 
 def generate_question(category):
+    # Collect all questions matching the selected category
     if category == "All":
-        all_questions = []
+        category_questions = []
 
         for question_list in questions.values():
-            all_questions.extend(question_list)
+            category_questions.extend(question_list)
+    else:
+        category_questions = questions[category]
 
-        return random.choice(all_questions)
+    # Filter out questions that have already been displayed
+    unused_questions = []
 
-    return random.choice(questions[category])
+    for question in category_questions:
+        if question not in used_questions:
+            unused_questions.append(question)
+
+    # Reset the category history when all its questions have been used
+    if not unused_questions:
+        for question in category_questions:
+            used_questions.discard(question)
+
+        unused_questions = category_questions.copy()
+
+    # Randomly select a question and add it to the history
+    selected_question = random.choice(unused_questions)
+    used_questions.add(selected_question)
+
+    return selected_question
 
 
+# Main interaction loop
 while True:
     print("\nAvailable categories:")
     print("All")
@@ -26,9 +50,11 @@ while True:
 
     command = input("\nChoose a category or 'q' to quit: ")
 
+    # Exit the program
     if command == "q":
         break
 
+    # Validate the selected category before generating a question
     if command == "All" or command in questions:
         print(generate_question(command))
     else:
