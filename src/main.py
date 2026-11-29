@@ -9,7 +9,7 @@ with open("data/questions.json", "r") as file:
 used_questions = set()
 
 
-def generate_question(category):
+def get_category_questions(category):
     # Collect all questions matching the selected category
     if category == "All":
         category_questions = []
@@ -19,18 +19,34 @@ def generate_question(category):
     else:
         category_questions = questions[category]
 
+    return category_questions
+
+
+def get_unused_questions(category_questions):
     # Filter out questions that have already been displayed
     unused_questions = []
-
+    
     for question in category_questions:
         if question not in used_questions:
             unused_questions.append(question)
 
+    return unused_questions
+
+
+def reset_category_history(category_questions):
+    # Remove category questions from the history
+    for question in category_questions:
+        used_questions.discard(question)
+
+
+def generate_question(category):
+    category_questions = get_category_questions(category)
+
+    unused_questions = get_unused_questions(category_questions)
+
     # Reset the category history when all its questions have been used
     if not unused_questions:
-        for question in category_questions:
-            used_questions.discard(question)
-
+        reset_category_history(category_questions)
         unused_questions = category_questions.copy()
 
     # Randomly select a question and add it to the history
