@@ -7,6 +7,7 @@ with open("data/questions.json", "r") as file:
 
 # Keep track of previously displayed questions
 used_questions = set()
+last_questions = {}
 
 
 def get_category_questions(category):
@@ -39,19 +40,40 @@ def reset_category_history(category_questions):
         used_questions.discard(question)
 
 
+def get_question_category(selected_question):
+    # Find the category of the selected question when using All
+    for category, question_list in questions.items():
+        if selected_question in question_list:
+            return category
+
+
 def generate_question(category):
     category_questions = get_category_questions(category)
 
     unused_questions = get_unused_questions(category_questions)
+
+    last_question = last_questions.get(category)
 
     # Reset the category history when all its questions have been used
     if not unused_questions:
         reset_category_history(category_questions)
         unused_questions = category_questions.copy()
 
+    # Prevent immediate question repetition
+    if last_question in unused_questions and len(unused_questions) > 1:
+        unused_questions.remove(last_question)
+
     # Randomly select a question and add it to the history
     selected_question = random.choice(unused_questions)
     used_questions.add(selected_question)
+
+    last_questions["All"] = selected_question
+
+    if category == "All":
+        original_category = get_question_category(selected_question)
+        last_questions[original_category] = selected_question
+    else:
+        last_questions[category] = selected_question
 
     return selected_question
 
