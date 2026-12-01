@@ -1,18 +1,42 @@
 {
-    "Philosophy": [
-        "Is happiness a choice?",
-        "Does absolute truth exist?"
-    ],
-    "Society": [
-        "Should voting be mandatory?",
-        "Is social media making us lonely?"
-    ],
-    "Economics": [
-        "Can money buy freedom?",
-        "Should inheritance be taxed?"
-    ],
-    "Ethics": [
-        "Is lying ever justified?",
-        "Do animals have moral rights?"
-    ]
+  "Philosophy": {
+    "philosophy_001": {
+      "en": "Is happiness a choice?",
+      "fr": "Le bonheur est-il un choix ?"
+    },
+    "philosophy_002": {
+      "en": "Does absolute truth exist?",
+      "fr": "La vérité absolue existe-t-elle ?"
+    }
+  },
+  "Society": {
+    "society_001": {
+      "en": "Should voting be mandatory?",
+      "fr": "Le vote devrait-il être obligatoire ?"
+    },
+    "society_002": {
+      "en": "Is social media making us lonely?",
+      "fr": "Les réseaux sociaux nous rendent-ils plus seuls ?"
+    }
+  },
+  "Economics": {
+    "economics_001": {
+      "en": "Can money buy freedom?",
+      "fr": "L'argent peut-il acheter la liberté ?"
+    },
+    "economics_002": {
+      "en": "Should inheritance be taxed?",
+      "fr": "Les héritages devraient-ils être imposés ?"
+    }
+  },
+  "Ethics": {
+    "ethics_001": {
+      "en": "Is lying ever justified?",
+      "fr": "Le mensonge est-il parfois justifié ?"
+    },
+    "ethics_002": {
+      "en": "Do animals have moral rights?",
+      "fr": "Les animaux ont-ils des droits moraux ?"
+    }
+  }
 }

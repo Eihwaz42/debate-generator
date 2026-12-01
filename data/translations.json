@@ -1,0 +1,34 @@
+{
+  "available_categories": {
+    "en": "Available categories:",
+    "fr": "Catégories disponibles :"
+  },
+  "invalid_category": {
+    "en": "Invalid category",
+    "fr": "Catégorie invalide"
+  },
+  "choose_category": {
+    "en": "Choose a category or 'q' to quit: ",
+    "fr": "Choisissez une catégorie ou 'q' pour quitter : "
+  },
+  "Philosophy": {
+    "en": "Philosophy",
+    "fr": "Philosophie"
+  },
+  "Society": {
+    "en": "Society",
+    "fr": "Société"
+  },
+  "Economics": {
+    "en": "Economics",
+    "fr": "Économie"
+  },
+  "Ethics": {
+    "en": "Ethics",
+    "fr": "Éthique"
+  },
+  "All": {
+    "en": "All",
+    "fr": "Toutes"
+  }
+}

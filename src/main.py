@@ -5,20 +5,29 @@ import json
 with open("data/questions.json", "r") as file:
     questions = json.load(file)
 
+# Load the interface translations
+with open("data/translations.json", "r") as file:
+    translations = json.load(file)
+
 # Keep track of previously displayed questions
 used_questions = set()
 last_questions = {}
 
+# Supported languages
+languages = {
+    "en": "English",
+    "fr": "Français"
+}
 
 def get_category_questions(category):
     # Collect all questions matching the selected category
     if category == "All":
         category_questions = []
 
-        for question_list in questions.values():
-            category_questions.extend(question_list)
+        for question_dict in questions.values():
+            category_questions.extend(question_dict.keys())
     else:
-        category_questions = questions[category]
+        category_questions = list(questions[category].keys())
 
     return category_questions
 
@@ -40,11 +49,23 @@ def reset_category_history(category_questions):
         used_questions.discard(question)
 
 
-def get_question_category(selected_question):
+def get_question_category(question_id):
     # Find the category of the selected question when using All
-    for category, question_list in questions.items():
-        if selected_question in question_list:
+    for category, question_dict in questions.items():
+        if question_id in question_dict:
             return category
+
+
+def get_category_key(command):
+    # Handle the All option
+    if command == translations["All"][language]:
+        return "All"
+
+    # Find the matching category
+    for category in questions:
+        if command == translations[category][language]:
+            return category
+    return None
 
 
 def generate_question(category):
@@ -73,27 +94,44 @@ def generate_question(category):
         original_category = get_question_category(selected_question)
         last_questions[original_category] = selected_question
     else:
+        original_category = category
         last_questions[category] = selected_question
 
-    return selected_question
+    return questions[original_category][selected_question][language]
 
+
+# Display available languages
+print("Available languages:")
+
+for code, name in languages.items():
+    print(code, "-", name)
+
+# Select and validate the language
+language = input("\nChoose your language: ")
+
+while language not in languages:
+    print("Invalid language")
+    language = input("Choose your language: ")
 
 # Main interaction loop
 while True:
-    print("\nAvailable categories:")
-    print("All")
+    print("\n" + translations["available_categories"][language])
+    print(translations["All"][language])
 
     for category in questions:
-        print(category)
+        print(translations[category][language])
 
-    command = input("\nChoose a category or 'q' to quit: ")
+    command = input("\n" + translations["choose_category"][language])
 
     # Exit the program
     if command == "q":
         break
 
+    # Convert the user input into an internal category key
+    category_key = get_category_key(command)
+
     # Validate the selected category before generating a question
-    if command == "All" or command in questions:
-        print(generate_question(command))
+    if category_key is not None:
+        print(generate_question(category_key))
     else:
-        print("Invalid category")
+        print(translations["invalid_category"][language])
