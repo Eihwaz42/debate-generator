@@ -1,7 +1,19 @@
+# Python
 .venv/
 __pycache__/
 *.pyc
+
+# Environment variables
 .env
+
+# Firmware backups and vendor references
 backups/
 firmware/
 references/
+
+# Arduino build artifacts
+build/
+*.bin
+*.elf
+*.map
+*.hex

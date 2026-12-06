@@ -1,42 +1,875 @@
 {
-  "Philosophy": {
-    "philosophy_001": {
-      "en": "Is happiness a choice?",
-      "fr": "Le bonheur est-il un choix ?"
+    "Philosophy": {
+        "philosophy_001": {
+            "en": "Is happiness a choice?",
+            "fr": "Le bonheur est-il un choix ?"
+        },
+        "philosophy_002": {
+            "en": "Does absolute truth exist?",
+            "fr": "La vérité absolue existe-t-elle ?"
+        },
+        "philosophy_003": {
+            "en": "Is it better to suffer injustice than to commit it?",
+            "fr": "Vaut-il mieux subir une injustice que la commettre ?",
+            "source": "Plato — Gorgias"
+        },
+        "philosophy_004": {
+            "en": "Are humans naturally good?",
+            "fr": "L'être humain est-il naturellement bon ?",
+            "source": "Mencius — Mengzi"
+        },
+        "philosophy_005": {
+            "en": "Can free will coexist with determinism?",
+            "fr": "Le libre arbitre est-il compatible avec le déterminisme ?",
+            "source": "Spinoza — Ethics"
+        },
+        "philosophy_006": {
+            "en": "Can we know anything with absolute certainty?",
+            "fr": "Peut-on connaître quelque chose avec une certitude absolue ?",
+            "source": "Descartes — Meditations"
+        },
+        "philosophy_007": {
+            "en": "Is ignorance bliss?",
+            "fr": "L'ignorance fait-elle le bonheur ?"
+        },
+        "philosophy_008": {
+            "en": "Does life need a purpose?",
+            "fr": "La vie doit-elle avoir un but ?",
+            "source": "Camus — The Myth of Sisyphus"
+        },
+        "philosophy_009": {
+            "en": "Can anything exist independently of everything else?",
+            "fr": "Une chose peut-elle exister indépendamment de tout le reste ?",
+            "source": "Nāgārjuna — Mūlamadhyamakakārikā"
+        },
+        "philosophy_010": {
+            "en": "Does happiness depend on virtue?",
+            "fr": "Le bonheur dépend-il de la vertu ?",
+            "source": "Aristotle — Nicomachean Ethics"
+        },
+        "philosophy_011": {
+            "en": "Can we achieve our goals without trying to control everything?",
+            "fr": "Peut-on atteindre ses objectifs sans chercher à tout contrôler ?",
+            "source": "Laozi — Tao Te Ching"
+        },
+        "philosophy_012": {
+            "en": "Are we responsible for who we become?",
+            "fr": "Sommes-nous responsables de ce que nous devenons ?",
+            "source": "Sartre — Existentialism Is a Humanism"
+        },
+        "philosophy_013": {
+            "en": "Can reason and faith coexist?",
+            "fr": "La raison et la foi peuvent-elles coexister ?",
+            "source": "Averroes — Decisive Treatise"
+        },
+        "philosophy_014": {
+            "en": "Is wisdom different from knowledge?",
+            "fr": "La sagesse se distingue-t-elle du savoir ?"
+        },
+        "philosophy_015": {
+            "en": "Would immortality make life meaningless?",
+            "fr": "L'immortalité priverait-elle la vie de son sens ?",
+            "source": "Bernard Williams — The Makropulos Case"
+        },
+        "philosophy_016": {
+            "en": "Can we be happy without passions?",
+            "fr": "Peut-on être heureux sans passions ?",
+            "source": "Émilie du Châtelet — Discours sur le bonheur"
+        },
+        "philosophy_017": {
+            "en": "Does language limit what we can think?",
+            "fr": "Le langage limite-t-il notre pensée ?",
+            "source": "Wittgenstein — Tractatus Logico-Philosophicus"
+        },
+        "philosophy_018": {
+            "en": "Is doubt necessary for knowledge?",
+            "fr": "Le doute est-il nécessaire à la connaissance ?"
+        },
+        "philosophy_019": {
+            "en": "Is philosophy useful if it offers no final answers?",
+            "fr": "La philosophie est-elle utile sans réponses définitives ?"
+        },
+        "philosophy_020": {
+            "en": "Can we be free without controlling our desires?",
+            "fr": "Peut-on être libre sans maîtriser ses désirs ?",
+            "source": "Epictetus — Discourses"
+        },
+        "philosophy_021": {
+            "en": "Is death something we should fear?",
+            "fr": "La mort est-elle quelque chose que nous devrions craindre ?",
+            "source": "Epicurus — Letter to Menoeceus"
+        },
+        "philosophy_022": {
+            "en": "Does suffering give life meaning?",
+            "fr": "La souffrance donne-t-elle un sens à la vie ?"
+        },
+        "philosophy_023": {
+            "en": "Can we create our own values?",
+            "fr": "Peut-on créer ses propres valeurs ?",
+            "source": "Nietzsche — Thus Spoke Zarathustra"
+        },
+        "philosophy_024": {
+            "en": "Can tradition be a source of freedom?",
+            "fr": "La tradition peut-elle être une source de liberté ?",
+            "source": "Confucius — Analects"
+        }
     },
-    "philosophy_002": {
-      "en": "Does absolute truth exist?",
-      "fr": "La vérité absolue existe-t-elle ?"
-    }
-  },
-  "Society": {
-    "society_001": {
-      "en": "Should voting be mandatory?",
-      "fr": "Le vote devrait-il être obligatoire ?"
+    "Ethics": {
+        "ethics_001": {
+            "en": "Is lying ever justified?",
+            "fr": "Le mensonge est-il parfois justifié ?",
+            "source": "Kant / Benjamin Constant — 1797 debate"
+        },
+        "ethics_003": {
+            "en": "Is morality relative or absolute?",
+            "fr": "La morale est-elle relative ou absolue ?"
+        },
+        "ethics_004": {
+            "en": "Should intentions matter more than consequences?",
+            "fr": "Les intentions comptent-elles davantage que les conséquences ?"
+        },
+        "ethics_006": {
+            "en": "Is selfishness a virtue?",
+            "fr": "L'égoïsme peut-il être une vertu ?",
+            "source": "Ayn Rand — The Virtue of Selfishness"
+        },
+        "ethics_007": {
+            "en": "Can ordinary people commit evil without malice?",
+            "fr": "Peut-on commettre le mal sans malveillance ?",
+            "source": "Hannah Arendt — Eichmann in Jerusalem"
+        },
+        "ethics_008": {
+            "en": "Is attention to others a moral duty?",
+            "fr": "Prêter attention aux autres est-il un devoir moral ?",
+            "source": "Simone Weil — Waiting for God"
+        },
+        "ethics_009": {
+            "en": "Must we help strangers when it costs us little?",
+            "fr": "Devons-nous aider les inconnus lorsque cela nous coûte peu ?",
+            "source": "Peter Singer — Famine, Affluence, and Morality"
+        },
+        "ethics_010": {
+            "en": "Can we become better by changing how we see others?",
+            "fr": "Peut-on devenir meilleur en changeant notre regard sur autrui ?",
+            "source": "Iris Murdoch — The Sovereignty of Good"
+        },
+        "ethics_011": {
+            "en": "Is forgiveness always desirable?",
+            "fr": "Le pardon est-il toujours souhaitable ?"
+        },
+        "ethics_012": {
+            "en": "Can punishment be just without rehabilitation?",
+            "fr": "Une peine peut-elle être juste sans réinsertion ?"
+        },
+        "ethics_013": {
+            "en": "Are we morally responsible for unintended harm?",
+            "fr": "Sommes-nous moralement responsables des torts involontaires ?"
+        },
+        "ethics_014": {
+            "en": "Should loyalty ever outweigh justice?",
+            "fr": "La loyauté doit-elle parfois primer sur la justice ?"
+        },
+        "ethics_015": {
+            "en": "Is refusing to act itself a moral choice?",
+            "fr": "Refuser d'agir est-il en soi un choix moral ?"
+        },
+        "ethics_016": {
+            "en": "Can compassion conflict with fairness?",
+            "fr": "La compassion peut-elle entrer en conflit avec l'équité ?"
+        },
+        "ethics_017": {
+            "en": "Do we have obligations to generations that have not yet been born?",
+            "fr": "Avons-nous des obligations envers les générations qui ne sont pas encore nées ?"
+        },
+        "ethics_018": {
+            "en": "Is moral courage possible without fear?",
+            "fr": "Le courage moral est-il possible sans peur ?"
+        },
+        "ethics_019": {
+            "en": "Should we judge people by their worst actions?",
+            "fr": "Faut-il juger les gens selon leurs pires actes ?"
+        },
+        "ethics_020": {
+            "en": "Can a good life require moral compromise?",
+            "fr": "Une vie bonne peut-elle exiger des compromis moraux ?"
+        }
     },
-    "society_002": {
-      "en": "Is social media making us lonely?",
-      "fr": "Les réseaux sociaux nous rendent-ils plus seuls ?"
-    }
-  },
-  "Economics": {
-    "economics_001": {
-      "en": "Can money buy freedom?",
-      "fr": "L'argent peut-il acheter la liberté ?"
+    "Society": {
+        "society_001": {
+            "en": "Should voting be mandatory?",
+            "fr": "Le vote devrait-il être obligatoire ?"
+        },
+        "society_002": {
+            "en": "Does social media increase our feelings of loneliness?",
+            "fr": "Les réseaux sociaux renforcent-ils notre sentiment de solitude ?"
+        },
+        "society_003": {
+            "en": "Can education overcome gender inequality?",
+            "fr": "L'éducation peut-elle abolir les inégalités entre les sexes ?",
+            "source": "Mary Wollstonecraft — A Vindication of the Rights of Woman"
+        },
+        "society_004": {
+            "en": "Are social categories universal?",
+            "fr": "Les catégories sociales sont-elles universelles ?",
+            "source": "Oyèrónkẹ́ Oyěwùmí — The Invention of Women"
+        },
+        "society_005": {
+            "en": "Can a society be tolerant of intolerance?",
+            "fr": "Une société peut-elle tolérer l'intolérance ?",
+            "source": "Karl Popper — The Open Society and Its Enemies"
+        },
+        "society_006": {
+            "en": "Is meritocracy possible in an unequal society?",
+            "fr": "La méritocratie est-elle possible dans une société inégalitaire ?"
+        },
+        "society_007": {
+            "en": "Should schools teach how to think rather than what to think?",
+            "fr": "L'école doit-elle apprendre à penser plutôt que quoi penser ?",
+            "source": "Paulo Freire — Pedagogy of the Oppressed"
+        },
+        "society_008": {
+            "en": "Can a person flourish without a community?",
+            "fr": "Peut-on s'épanouir sans communauté ?",
+            "source": "Kwame Gyekye — Tradition and Modernity"
+        },
+        "society_009": {
+            "en": "Does society reward conformity more than creativity?",
+            "fr": "La société récompense-t-elle davantage le conformisme que la créativité ?"
+        },
+        "society_010": {
+            "en": "Should public spaces be free from advertising?",
+            "fr": "Les espaces publics devraient-ils être exempts de publicité ?"
+        },
+        "society_011": {
+            "en": "Is privacy becoming a luxury?",
+            "fr": "La vie privée devient-elle un luxe ?"
+        },
+        "society_012": {
+            "en": "Can a society function without shared values?",
+            "fr": "Une société peut-elle fonctionner sans valeurs communes ?"
+        },
+        "society_013": {
+            "en": "Does charity reinforce the inequalities it seeks to reduce?",
+            "fr": "La charité renforce-t-elle les inégalités qu'elle cherche à réduire ?"
+        },
+        "society_014": {
+            "en": "Should education prioritize citizenship or employment?",
+            "fr": "L'éducation doit-elle privilégier la citoyenneté ou l'emploi ?"
+        },
+        "society_015": {
+            "en": "Can traditions survive without changing?",
+            "fr": "Les traditions peuvent-elles survivre sans évoluer ?"
+        },
+        "society_016": {
+            "en": "Is social recognition necessary for dignity?",
+            "fr": "La reconnaissance sociale est-elle nécessaire à la dignité ?"
+        },
+        "society_017": {
+            "en": "Should public institutions accommodate religious practices?",
+            "fr": "Les institutions publiques doivent-elles s'adapter aux pratiques religieuses ?"
+        }
     },
-    "economics_002": {
-      "en": "Should inheritance be taxed?",
-      "fr": "Les héritages devraient-ils être imposés ?"
-    }
-  },
-  "Ethics": {
-    "ethics_001": {
-      "en": "Is lying ever justified?",
-      "fr": "Le mensonge est-il parfois justifié ?"
+    "Economics": {
+        "economics_001": {
+            "en": "Can we be truly free without financial independence?",
+            "fr": "Peut-on être véritablement libre sans indépendance financière ?"
+        },
+        "economics_002": {
+            "en": "Should inheritance be taxed?",
+            "fr": "Les héritages devraient-ils être imposés ?"
+        },
+        "economics_003": {
+            "en": "Does work liberate or alienate us?",
+            "fr": "Le travail nous libère-t-il ou nous aliène-t-il ?",
+            "source": "Karl Marx — Economic and Philosophic Manuscripts of 1844"
+        },
+        "economics_004": {
+            "en": "Is economic growth meaningful without freedom?",
+            "fr": "La croissance économique a-t-elle un sens sans liberté ?",
+            "source": "Amartya Sen — Development as Freedom"
+        },
+        "economics_005": {
+            "en": "Can communities manage resources without privatization?",
+            "fr": "Peut-on gérer des ressources collectivement sans les privatiser ?",
+            "source": "Elinor Ostrom — Governing the Commons"
+        },
+        "economics_006": {
+            "en": "Is a wealthy society necessarily a just society?",
+            "fr": "Une société prospère est-elle nécessairement juste ?",
+            "source": "Martha Nussbaum — Creating Capabilities"
+        },
+        "economics_007": {
+            "en": "Should everyone receive a universal basic income?",
+            "fr": "Tout le monde devrait-il recevoir un revenu universel ?"
+        },
+        "economics_008": {
+            "en": "Are markets capable of valuing everything that matters?",
+            "fr": "Les marchés peuvent-ils évaluer tout ce qui compte ?",
+            "source": "Michael Sandel — What Money Can't Buy"
+        },
+        "economics_009": {
+            "en": "Should unpaid care work be paid?",
+            "fr": "Le travail domestique et de soin non rémunéré devrait-il être payé ?",
+            "source": "Silvia Federici — Wages Against Housework"
+        },
+        "economics_010": {
+            "en": "Can capitalism exist without endless growth?",
+            "fr": "Le capitalisme peut-il exister sans croissance infinie ?"
+        },
+        "economics_012": {
+            "en": "Should essential goods ever be sold for profit?",
+            "fr": "Les biens essentiels devraient-ils pouvoir être vendus à profit ?"
+        },
+        "economics_013": {
+            "en": "Is competition necessary for innovation?",
+            "fr": "La concurrence est-elle nécessaire à l'innovation ?"
+        },
+        "economics_014": {
+            "en": "Should companies have responsibilities beyond making a profit?",
+            "fr": "Les entreprises devraient-elles avoir d'autres responsabilités que la recherche du profit ?"
+        },
+        "economics_015": {
+            "en": "Can extreme wealth be earned fairly?",
+            "fr": "Peut-on acquérir une fortune immense de manière équitable ?"
+        },
+        "economics_016": {
+            "en": "Should economic success be measured by well-being instead of GDP?",
+            "fr": "Faut-il mesurer la réussite économique par le bien-être plutôt que le PIB ?"
+        },
+        "economics_017": {
+            "en": "Does consumer choice amount to real power?",
+            "fr": "Le choix des consommateurs constitue-t-il un véritable pouvoir ?"
+        }
     },
-    "ethics_002": {
-      "en": "Do animals have moral rights?",
-      "fr": "Les animaux ont-ils des droits moraux ?"
+    "Politics": {
+        "politics_002": {
+            "en": "Can freedom of speech undermine freedom itself?",
+            "fr": "La liberté d'expression peut-elle menacer la liberté elle-même ?",
+            "source": "John Stuart Mill — On Liberty"
+        },
+        "politics_003": {
+            "en": "Should the majority always prevail?",
+            "fr": "La majorité doit-elle toujours l'emporter ?",
+            "source": "Alexis de Tocqueville — Democracy in America"
+        },
+        "politics_004": {
+            "en": "Can political power exist without coercion?",
+            "fr": "Le pouvoir politique peut-il exister sans coercition ?",
+            "source": "Hannah Arendt — On Violence"
+        },
+        "politics_005": {
+            "en": "Is a society without prisons conceivable?",
+            "fr": "Une société sans prisons est-elle envisageable ?",
+            "source": "Angela Davis — Are Prisons Obsolete?"
+        },
+        "politics_006": {
+            "en": "Should experts have more political power than ordinary citizens?",
+            "fr": "Les experts devraient-ils avoir davantage de pouvoir politique que les citoyens ?"
+        },
+        "politics_007": {
+            "en": "Can democracy function without political parties?",
+            "fr": "La démocratie peut-elle fonctionner sans partis politiques ?"
+        },
+        "politics_008": {
+            "en": "Is political neutrality possible?",
+            "fr": "La neutralité politique est-elle possible ?"
+        },
+        "politics_009": {
+            "en": "Should elected officials follow voters or their own judgment?",
+            "fr": "Les élus doivent-ils suivre leurs électeurs ou leur propre jugement ?",
+            "source": "Edmund Burke — Speech to the Electors of Bristol"
+        },
+        "politics_010": {
+            "en": "Can surveillance be compatible with liberty?",
+            "fr": "La surveillance est-elle compatible avec la liberté ?",
+            "source": "Michel Foucault — Discipline and Punish"
+        },
+        "politics_011": {
+            "en": "Is civil disobedience a democratic duty?",
+            "fr": "La désobéissance civile peut-elle être un devoir démocratique ?",
+            "source": "Martin Luther King Jr. — Letter from Birmingham Jail"
+        },
+        "politics_013": {
+            "en": "Can a government be legitimate without consent?",
+            "fr": "Un gouvernement peut-il être légitime sans consentement ?",
+            "source": "John Locke — Second Treatise of Government"
+        },
+        "politics_014": {
+            "en": "Should political leaders be held to higher moral standards?",
+            "fr": "Les dirigeants doivent-ils respecter des exigences morales plus élevées ?"
+        },
+        "politics_015": {
+            "en": "Is compromise a virtue or a weakness in politics?",
+            "fr": "Le compromis est-il une vertu ou une faiblesse en politique ?"
+        }
+    },
+    "Science & Technology": {
+        "science_technology_001": {
+            "en": "Can a machine genuinely understand language?",
+            "fr": "Une machine peut-elle réellement comprendre le langage ?",
+            "source": "John Searle — Minds, Brains, and Programs"
+        },
+        "science_technology_002": {
+            "en": "Should we be able to choose our children's genetic traits?",
+            "fr": "Devrait-on pouvoir choisir les caractéristiques génétiques de ses enfants ?"
+        },
+        "science_technology_003": {
+            "en": "Can scientific research ever be morally neutral?",
+            "fr": "La recherche scientifique peut-elle être moralement neutre ?"
+        },
+        "science_technology_004": {
+            "en": "Does technology challenge what it means to be human?",
+            "fr": "La technologie remet-elle en question notre définition de l'humain ?",
+            "source": "Donna Haraway — A Cyborg Manifesto"
+        },
+        "science_technology_005": {
+            "en": "Should AI systems ever have legal rights?",
+            "fr": "Les IA devraient-elles un jour avoir des droits juridiques ?"
+        },
+        "science_technology_006": {
+            "en": "Can scientific progress make society worse?",
+            "fr": "Le progrès scientifique peut-il détériorer la société ?"
+        },
+        "science_technology_007": {
+            "en": "Does science discover reality or construct models of it?",
+            "fr": "La science découvre-t-elle la réalité ou en construit-elle des modèles ?"
+        },
+        "science_technology_008": {
+            "en": "Should we trust algorithms more than human judgment?",
+            "fr": "Faut-il faire davantage confiance aux algorithmes qu'au jugement humain ?"
+        },
+        "science_technology_009": {
+            "en": "Should a dangerous scientific discovery be made public?",
+            "fr": "Une découverte scientifique dangereuse devrait-elle être rendue publique ?"
+        },
+        "science_technology_010": {
+            "en": "Is consciousness reducible to brain activity?",
+            "fr": "La conscience se réduit-elle à l'activité cérébrale ?",
+            "source": "Thomas Nagel — What Is It Like to Be a Bat?"
+        },
+        "science_technology_012": {
+            "en": "Can scientific revolutions change what counts as evidence?",
+            "fr": "Les révolutions scientifiques changent-elles ce qui constitue une preuve ?",
+            "source": "Thomas Kuhn — The Structure of Scientific Revolutions"
+        },
+        "science_technology_013": {
+            "en": "Should we revive extinct species if we can?",
+            "fr": "Faut-il ressusciter les espèces disparues si nous le pouvons ?"
+        },
+        "science_technology_014": {
+            "en": "Does automation free us or make us dependent?",
+            "fr": "L'automatisation nous libère-t-elle ou nous rend-elle dépendants ?"
+        },
+        "science_technology_015": {
+            "en": "Does offering a service for free justify the exploitation of our personal data?",
+            "fr": "La gratuité d'un service justifie-t-elle l'exploitation de nos données personnelles ?"
+        },
+        "science_technology_016": {
+            "en": "Is mathematics invented or discovered?",
+            "fr": "Les mathématiques sont-elles inventées ou découvertes ?"
+        },
+        "science_technology_017": {
+            "en": "Does chance really exist?",
+            "fr": "Le hasard existe-t-il réellement ?"
+        },
+        "science_technology_018": {
+            "en": "Would time exist in a universe where nothing changes?",
+            "fr": "Le temps existerait-il dans un univers où rien ne change ?"
+        },
+        "science_technology_019": {
+            "en": "Does a scientific discovery have value even without a practical application?",
+            "fr": "Une découverte scientifique a-t-elle de la valeur même sans application pratique ?"
+        },
+        "science_technology_020": {
+            "en": "Are there limits to what the human mind can understand?",
+            "fr": "Existe-t-il des limites à ce que l'esprit humain peut comprendre ?"
+        },
+        "science_technology_021": {
+            "en": "How far should we go to extend human life?",
+            "fr": "Jusqu'où devrait-on aller pour prolonger la vie humaine ?"
+        },
+        "science_technology_022": {
+            "en": "Should science have ethical limits?",
+            "fr": "La science devrait-elle avoir des limites éthiques ?"
+        }
+    },
+    "Environment": {
+        "environment_001": {
+            "en": "Can nature have value independent of humans?",
+            "fr": "La nature a-t-elle une valeur indépendante des humains ?",
+            "source": "Aldo Leopold — A Sand County Almanac"
+        },
+        "environment_002": {
+            "en": "Should living organisms be patentable?",
+            "fr": "Le vivant devrait-il être brevetable ?",
+            "source": "Vandana Shiva — Biopiracy"
+        },
+        "environment_003": {
+            "en": "Should uncertain environmental risks justify restrictions?",
+            "fr": "Des risques environnementaux incertains justifient-ils des restrictions ?",
+            "source": "Rachel Carson — Silent Spring"
+        },
+        "environment_004": {
+            "en": "Can economic growth be compatible with ecological limits?",
+            "fr": "La croissance économique est-elle compatible avec les limites écologiques ?"
+        },
+        "environment_005": {
+            "en": "Should rivers and forests have legal rights?",
+            "fr": "Les fleuves et les forêts devraient-ils avoir des droits juridiques ?",
+            "source": "Christopher Stone — Should Trees Have Standing?"
+        },
+        "environment_006": {
+            "en": "Is individual action meaningful in a climate crisis?",
+            "fr": "L'action individuelle a-t-elle un sens face à la crise climatique ?"
+        },
+        "environment_007": {
+            "en": "Should wealthy countries bear more of the climate burden?",
+            "fr": "Les pays riches doivent-ils assumer davantage du coût climatique ?"
+        },
+        "environment_008": {
+            "en": "Should conservation prioritize species or individual animals?",
+            "fr": "La conservation doit-elle privilégier les espèces ou les animaux individuels ?"
+        },
+        "environment_009": {
+            "en": "Can zoos be ethically justified?",
+            "fr": "Les zoos peuvent-ils être éthiquement justifiés ?"
+        },
+        "environment_010": {
+            "en": "Should humans intervene to reduce suffering in the wild?",
+            "fr": "Faut-il intervenir pour réduire la souffrance des animaux sauvages ?"
+        },
+        "environment_011": {
+            "en": "Is wilderness a place without humans?",
+            "fr": "La nature sauvage est-elle nécessairement un lieu sans humains ?",
+            "source": "William Cronon — The Trouble with Wilderness"
+        },
+        "environment_012": {
+            "en": "Should environmental policy limit luxury consumption?",
+            "fr": "La politique écologique doit-elle limiter la consommation de luxe ?"
+        },
+        "environment_013": {
+            "en": "Could we thrive in an entirely artificial world?",
+            "fr": "Pourrions-nous nous épanouir dans un monde entièrement artificiel ?"
+        },
+        "environment_014": {
+            "en": "Do we owe more to local ecosystems than distant ones?",
+            "fr": "Avons-nous davantage de devoirs envers les écosystèmes proches ?"
+        }
+    },
+    "Relationships": {
+        "relationships_001": {
+            "en": "Is love a feeling or a practice?",
+            "fr": "L'amour est-il un sentiment ou une pratique ?",
+            "source": "bell hooks — All About Love"
+        },
+        "relationships_003": {
+            "en": "Can we understand others without questioning our worldview?",
+            "fr": "Peut-on comprendre autrui sans questionner sa vision du monde ?",
+            "source": "María Lugones — Playfulness, World-Travelling, and Loving Perception"
+        },
+        "relationships_004": {
+            "en": "Can unconditional love coexist with boundaries?",
+            "fr": "L'amour inconditionnel est-il compatible avec des limites ?"
+        },
+        "relationships_005": {
+            "en": "Should friends always tell each other the truth?",
+            "fr": "Les amis doivent-ils toujours se dire la vérité ?"
+        },
+        "relationships_006": {
+            "en": "Can jealousy ever be a sign of love?",
+            "fr": "La jalousie peut-elle être une preuve d'amour ?"
+        },
+        "relationships_007": {
+            "en": "Do we owe our parents gratitude regardless of their actions?",
+            "fr": "Devons-nous de la gratitude à nos parents quels que soient leurs actes ?"
+        },
+        "relationships_008": {
+            "en": "Is solitude necessary for meaningful relationships?",
+            "fr": "La solitude est-elle nécessaire aux relations profondes ?"
+        },
+        "relationships_009": {
+            "en": "Can love survive without admiration?",
+            "fr": "L'amour peut-il survivre sans admiration ?"
+        },
+        "relationships_010": {
+            "en": "Does true friendship require reciprocity?",
+            "fr": "Une véritable amitié exige-t-elle de la réciprocité ?"
+        },
+        "relationships_011": {
+            "en": "Can a relationship be successful even if it ends?",
+            "fr": "Une relation peut-elle être réussie même si elle se termine ?"
+        },
+        "relationships_012": {
+            "en": "Does love require understanding the other person?",
+            "fr": "L'amour exige-t-il de comprendre l'autre ?"
+        },
+        "relationships_013": {
+            "en": "Can caring for someone undermine their autonomy?",
+            "fr": "Prendre soin de quelqu'un peut-il nuire à son autonomie ?",
+            "source": "Nel Noddings — Caring"
+        },
+        "relationships_014": {
+            "en": "Is emotional independence always desirable?",
+            "fr": "L'indépendance affective est-elle toujours souhaitable ?"
+        }
+    },
+    "Art & Culture": {
+        "art_culture_001": {
+            "en": "Must art be beautiful?",
+            "fr": "L'art doit-il être beau ?",
+            "source": "Arthur Danto — The Abuse of Beauty"
+        },
+        "art_culture_002": {
+            "en": "Can images of suffering make us more compassionate?",
+            "fr": "Les images de souffrance nous rendent-elles plus compatissants ?",
+            "source": "Susan Sontag — Regarding the Pain of Others"
+        },
+        "art_culture_003": {
+            "en": "Can art be separated from its creator?",
+            "fr": "Peut-on séparer l'œuvre de son auteur ?"
+        },
+        "art_culture_004": {
+            "en": "Does reproduction diminish the value of art?",
+            "fr": "La reproduction diminue-t-elle la valeur de l'art ?",
+            "source": "Walter Benjamin — The Work of Art in the Age of Mechanical Reproduction"
+        },
+        "art_culture_005": {
+            "en": "Can an AI-generated work be art?",
+            "fr": "Une œuvre générée par une IA peut-elle être de l'art ?"
+        },
+        "art_culture_006": {
+            "en": "Does art need an audience?",
+            "fr": "L'art a-t-il besoin d'un public ?"
+        },
+        "art_culture_007": {
+            "en": "Should art challenge society or comfort it?",
+            "fr": "L'art doit-il bousculer la société ou la réconforter ?"
+        },
+        "art_culture_008": {
+            "en": "Can taste be educated?",
+            "fr": "Le goût peut-il s'éduquer ?",
+            "source": "David Hume — Of the Standard of Taste"
+        },
+        "art_culture_009": {
+            "en": "Should cultural artifacts be returned to their places of origin?",
+            "fr": "Les objets culturels doivent-ils retourner dans leur lieu d'origine ?"
+        },
+        "art_culture_010": {
+            "en": "Can a translation surpass the original?",
+            "fr": "Une traduction peut-elle surpasser l'original ?"
+        },
+        "art_culture_011": {
+            "en": "Does fiction reveal truths that facts cannot?",
+            "fr": "La fiction révèle-t-elle des vérités inaccessibles aux faits ?"
+        },
+        "art_culture_012": {
+            "en": "Can cultural borrowing be respectful without permission?",
+            "fr": "Un emprunt culturel peut-il être respectueux sans autorisation ?"
+        },
+        "art_culture_013": {
+            "en": "Should public funding support unpopular art?",
+            "fr": "L'argent public doit-il financer l'art impopulaire ?"
+        },
+        "art_culture_014": {
+            "en": "Can prejudice shape what we consider knowledge?",
+            "fr": "Les préjugés façonnent-ils ce que nous considérons comme du savoir ?",
+            "source": "Christine de Pizan — The Book of the City of Ladies"
+        }
+    },
+    "Psychology": {
+        "psychology_001": {
+            "en": "Is identity discovered or constructed?",
+            "fr": "L'identité se découvre-t-elle ou se construit-elle ?",
+            "source": "Simone de Beauvoir — The Second Sex"
+        },
+        "psychology_002": {
+            "en": "Can we trust our own memories?",
+            "fr": "Peut-on faire confiance à ses propres souvenirs ?"
+        },
+        "psychology_003": {
+            "en": "Can we choose our emotions?",
+            "fr": "Peut-on choisir ses émotions ?"
+        },
+        "psychology_004": {
+            "en": "Do our actions shape our identity?",
+            "fr": "Nos actes façonnent-ils notre identité ?",
+            "source": "Judith Butler — Gender Trouble"
+        },
+        "psychology_005": {
+            "en": "Can self-deception be beneficial?",
+            "fr": "Se mentir à soi-même peut-il être bénéfique ?"
+        },
+        "psychology_006": {
+            "en": "Is authenticity possible when we constantly adapt to others?",
+            "fr": "Peut-on être authentique en s'adaptant constamment aux autres ?"
+        },
+        "psychology_007": {
+            "en": "Does knowing our biases help us overcome them?",
+            "fr": "Connaître nos biais nous aide-t-il à les dépasser ?"
+        },
+        "psychology_008": {
+            "en": "Can we truly understand our own motivations?",
+            "fr": "Peut-on vraiment comprendre ses propres motivations ?"
+        },
+        "psychology_009": {
+            "en": "Is resilience always a desirable trait?",
+            "fr": "La résilience est-elle toujours une qualité souhaitable ?"
+        },
+        "psychology_010": {
+            "en": "Does regret help us become better people?",
+            "fr": "Le regret nous aide-t-il à devenir meilleurs ?"
+        },
+        "psychology_011": {
+            "en": "Can happiness and sadness coexist?",
+            "fr": "Le bonheur et la tristesse peuvent-ils coexister ?"
+        },
+        "psychology_012": {
+            "en": "Does comparison prevent contentment?",
+            "fr": "La comparaison empêche-t-elle d'être satisfait ?"
+        },
+        "psychology_013": {
+            "en": "Can people fundamentally change their personality?",
+            "fr": "Peut-on changer profondément de personnalité ?"
+        },
+        "psychology_014": {
+            "en": "Is intuition a form of knowledge?",
+            "fr": "L'intuition est-elle une forme de connaissance ?"
+        },
+        "psychology_015": {
+            "en": "Is our personality shaped more by our genes or our experiences?",
+            "fr": "Notre personnalité est-elle davantage façonnée par nos gènes ou par nos expériences ?"
+        }
+    },
+    "Geopolitics": {
+        "geopolitics_001": {
+            "en": "Can patriotism become an obstacle to humanity?",
+            "fr": "Le patriotisme peut-il devenir un obstacle à l'humanité ?",
+            "source": "Rabindranath Tagore — Nationalism"
+        },
+        "geopolitics_002": {
+            "en": "Can prosperity cause the decline of civilizations?",
+            "fr": "La prospérité peut-elle provoquer le déclin des civilisations ?",
+            "source": "Ibn Khaldun — Muqaddimah"
+        },
+        "geopolitics_003": {
+            "en": "Can a people be free if others define its identity?",
+            "fr": "Un peuple peut-il être libre si d'autres définissent son identité ?",
+            "source": "Frantz Fanon — Black Skin, White Masks"
+        },
+        "geopolitics_004": {
+            "en": "Are national borders morally justified?",
+            "fr": "Les frontières nationales sont-elles moralement justifiées ?"
+        },
+        "geopolitics_005": {
+            "en": "Can humanitarian intervention respect national sovereignty?",
+            "fr": "L'intervention humanitaire peut-elle respecter la souveraineté nationale ?"
+        },
+        "geopolitics_006": {
+            "en": "Can peace exist without justice?",
+            "fr": "La paix peut-elle exister sans justice ?"
+        },
+        "geopolitics_007": {
+            "en": "Should former colonial powers pay reparations?",
+            "fr": "Les anciennes puissances coloniales doivent-elles verser des réparations ?"
+        },
+        "geopolitics_008": {
+            "en": "Can universal ethics be defined by dominant powers?",
+            "fr": "Les puissances dominantes peuvent-elles définir une morale universelle ?",
+            "source": "Enrique Dussel — Ethics of Liberation"
+        },
+        "geopolitics_009": {
+            "en": "Does economic interdependence prevent war?",
+            "fr": "L'interdépendance économique empêche-t-elle la guerre ?"
+        },
+        "geopolitics_010": {
+            "en": "Should citizenship depend on birthplace?",
+            "fr": "La citoyenneté doit-elle dépendre du lieu de naissance ?"
+        },
+        "geopolitics_011": {
+            "en": "Can international sanctions be ethical if civilians suffer?",
+            "fr": "Les sanctions internationales sont-elles éthiques si les civils en souffrent ?"
+        },
+        "geopolitics_012": {
+            "en": "Should countries prioritize their own citizens over humanity?",
+            "fr": "Les États doivent-ils privilégier leurs citoyens plutôt que l'humanité ?"
+        },
+        "geopolitics_013": {
+            "en": "Can global institutions be democratic?",
+            "fr": "Les institutions mondiales peuvent-elles être démocratiques ?"
+        }
+    },
+    "Dilemmas": {
+        "dilemmas_001": {
+            "en": "If every part of a ship is replaced, is it still the same ship?",
+            "fr": "Si toutes les pièces d'un bateau sont remplacées, reste-t-il le même bateau ?",
+            "source": "Plutarch — Life of Theseus"
+        },
+        "dilemmas_002": {
+            "en": "Would you enter a simulation that guarantees perfect happiness?",
+            "fr": "Entreriez-vous dans une simulation garantissant un bonheur parfait ?",
+            "source": "Robert Nozick — Anarchy, State, and Utopia"
+        },
+        "dilemmas_003": {
+            "en": "What society would you design without knowing your place in it?",
+            "fr": "Quelle société créeriez-vous sans connaître votre place en son sein ?",
+            "source": "John Rawls — A Theory of Justice"
+        },
+        "dilemmas_004": {
+            "en": "Would you remain moral if nobody could discover your actions?",
+            "fr": "Resteriez-vous moral si personne ne pouvait découvrir vos actes ?",
+            "source": "Plato — Republic, Ring of Gyges"
+        },
+        "dilemmas_005": {
+            "en": "Would you divert a trolley to kill one person instead of five?",
+            "fr": "Dévieriez-vous un tramway pour tuer une personne plutôt que cinq ?",
+            "source": "Philippa Foot — The Problem of Abortion and the Doctrine of the Double Effect"
+        },
+        "dilemmas_006": {
+            "en": "If you dream you are a butterfly, how do you know which life is real?",
+            "fr": "Si vous rêvez d'être un papillon, comment savoir quelle vie est réelle ?",
+            "source": "Zhuangzi — Butterfly Dream"
+        },
+        "dilemmas_007": {
+            "en": "If a perfect copy of you exists, which one is really you?",
+            "fr": "Si une copie parfaite de vous existe, laquelle est vraiment vous ?",
+            "source": "Derek Parfit — Reasons and Persons"
+        },
+        "dilemmas_008": {
+            "en": "Can someone know everything about color without ever seeing it?",
+            "fr": "Peut-on tout savoir sur les couleurs sans jamais les avoir vues ?",
+            "source": "Frank Jackson — Epiphenomenal Qualia"
+        },
+        "dilemmas_009": {
+            "en": "Would you sacrifice your career to expose a serious injustice?",
+            "fr": "Sacrifieriez-vous votre carrière pour dénoncer une grave injustice ?"
+        },
+        "dilemmas_010": {
+            "en": "Would you erase a painful memory if it changed your personality?",
+            "fr": "Effaceriez-vous un souvenir douloureux si cela changeait votre personnalité ?"
+        },
+        "dilemmas_011": {
+            "en": "Would you save a masterpiece or an unknown person's life?",
+            "fr": "Sauveriez-vous un chef-d'œuvre ou la vie d'un inconnu ?"
+        },
+        "dilemmas_012": {
+            "en": "Would you accept a fairer society if you personally became poorer?",
+            "fr": "Accepteriez-vous une société plus juste si vous deveniez plus pauvre ?"
+        },
+        "dilemmas_013": {
+            "en": "Would you reveal a truth that destroys a loved one's happiness?",
+            "fr": "Révéleriez-vous une vérité qui détruit le bonheur d'un proche ?"
+        },
+        "dilemmas_014": {
+            "en": "Would you give up privacy for a guarantee of personal safety?",
+            "fr": "Renonceriez-vous à votre vie privée contre une garantie de sécurité ?"
+        },
+        "dilemmas_015": {
+            "en": "If a prediction says you will fail, can knowing it make it false?",
+            "fr": "Si une prédiction annonce votre échec, la connaître peut-elle la rendre fausse ?"
+        },
+        "dilemmas_016": {
+            "en": "Would you choose a shorter meaningful life over a long comfortable one?",
+            "fr": "Choisiriez-vous une vie courte et riche de sens plutôt qu'une longue vie confortable ?"
+        }
     }
-  }
 }

@@ -1,34 +1,66 @@
 {
-  "available_categories": {
-    "en": "Available categories:",
-    "fr": "Catégories disponibles :"
-  },
-  "invalid_category": {
-    "en": "Invalid category",
-    "fr": "Catégorie invalide"
-  },
-  "choose_category": {
-    "en": "Choose a category or 'q' to quit: ",
-    "fr": "Choisissez une catégorie ou 'q' pour quitter : "
-  },
-  "Philosophy": {
-    "en": "Philosophy",
-    "fr": "Philosophie"
-  },
-  "Society": {
-    "en": "Society",
-    "fr": "Société"
-  },
-  "Economics": {
-    "en": "Economics",
-    "fr": "Économie"
-  },
-  "Ethics": {
-    "en": "Ethics",
-    "fr": "Éthique"
-  },
-  "All": {
-    "en": "All",
-    "fr": "Toutes"
-  }
+    "Philosophy": {
+        "en": "Philosophy",
+        "fr": "Philosophie"
+    },
+    "Ethics": {
+        "en": "Ethics",
+        "fr": "Éthique"
+    },
+    "Society": {
+        "en": "Society",
+        "fr": "Société"
+    },
+    "Economics": {
+        "en": "Economics",
+        "fr": "Économie"
+    },
+    "Politics": {
+        "en": "Politics",
+        "fr": "Politique"
+    },
+    "Science & Technology": {
+        "en": "Science & Technology",
+        "fr": "Science et technologie"
+    },
+    "Environment": {
+        "en": "Environment",
+        "fr": "Environnement"
+    },
+    "Relationships": {
+        "en": "Relationships",
+        "fr": "Relations humaines"
+    },
+    "Art & Culture": {
+        "en": "Art & Culture",
+        "fr": "Art et culture"
+    },
+    "Psychology": {
+        "en": "Psychology",
+        "fr": "Psychologie"
+    },
+    "Geopolitics": {
+        "en": "Geopolitics",
+        "fr": "Géopolitique"
+    },
+    "Dilemmas": {
+        "en": "Dilemmas",
+        "fr": "Dilemmes"
+    },
+    "All": {
+        "en": "All",
+        "fr": "Toutes"
+    },
+    "available_categories": {
+        "en": "Available categories:",
+        "fr": "Catégories disponibles :"
+    },
+    "invalid_category": {
+        "en": "Invalid category",
+        "fr": "Catégorie invalide"
+    },
+    "choose_category": {
+        "en": "Choose a category or 'q' to quit: ",
+        "fr": "Choisissez une catégorie ou 'q' pour quitter : "
+    }
 }
